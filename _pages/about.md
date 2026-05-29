@@ -27,9 +27,98 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 
 
 # 🔥 News
-- *2026.04*: &nbsp;🎉🎉 Our one paper was accepted by SIGIR 2026! 
+- *2026.04*: &nbsp;🎉🎉 Our one paper was accepted by SIGIR 2026!
 
-# 📝 Publications 
+# 🚀 Projects
+
+<style>
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 12px 0 22px;
+}
+@media (max-width: 720px) {
+  .project-grid { grid-template-columns: 1fr; }
+}
+.project-card {
+  display: block;
+  border: 1px solid #e3e7ee;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  text-decoration: none;
+  color: inherit;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.project-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 54, 159, 0.10);
+  border-color: #00369F;
+}
+.project-card .cover {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  background: #f4f7fc;
+}
+.project-card .body {
+  padding: 10px 12px 12px;
+}
+.project-card .title {
+  font-weight: 600;
+  font-size: 0.96rem;
+  color: #00369F;
+  margin: 0 0 4px;
+}
+.project-card .desc {
+  font-size: 0.82rem;
+  color: #525c6b;
+  line-height: 1.45;
+  margin: 0;
+}
+.project-card.placeholder {
+  border-style: dashed;
+  background: #f7f9fc;
+  cursor: default;
+  pointer-events: none;
+}
+.project-card.placeholder .cover {
+  display: flex; align-items: center; justify-content: center;
+  color: #8a93a3; font-style: italic; font-size: 0.9rem;
+}
+</style>
+
+<div class="project-grid">
+
+  <a class="project-card" href="https://dut-lujunyu.github.io/ToxiCN-Family/" target="_blank">
+    <img class="cover" src="images/projects/toxicn-family.png" alt="ToxiCN-Family">
+    <div class="body">
+      <p class="title">ToxiCN-Family</p>
+      <p class="desc">Chinese toxic language benchmarks — text &amp; multimodal (ToxiCN, ToxiCN_MM).</p>
+    </div>
+  </a>
+
+  <div class="project-card placeholder" aria-hidden="true">
+    <div class="cover">Coming soon</div>
+    <div class="body">
+      <p class="title">&nbsp;</p>
+      <p class="desc">&nbsp;</p>
+    </div>
+  </div>
+
+  <div class="project-card placeholder" aria-hidden="true">
+    <div class="cover">Coming soon</div>
+    <div class="body">
+      <p class="title">&nbsp;</p>
+      <p class="desc">&nbsp;</p>
+    </div>
+  </div>
+
+</div>
+
+# 📝 Publications
 
 <!-- for example -->
 <!-- - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ACL 2024</span><span style="color:red">(Oral)</span> [GenTranslate: Large Language Models are Generative Multilingual Speech and Machine Translators](https://aclanthology.org/2024.acl-long.5.pdf), **<u>Yuchen Hu</u>**, Chen Chen, Chao-Han Huck Yang, Ruizhe Li, Dong Zhang, Zhehuai Chen, Eng Siong Chng. [[Code]](https://github.com/YUCHEN005/GenTranslate) [[Data]](https://huggingface.co/datasets/PeacefulData/HypoTranslate) -->

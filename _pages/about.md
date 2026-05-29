@@ -100,22 +100,6 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
     </div>
   </a>
 
-  <div class="project-card placeholder" aria-hidden="true">
-    <div class="cover">Coming soon</div>
-    <div class="body">
-      <p class="title">&nbsp;</p>
-      <p class="desc">&nbsp;</p>
-    </div>
-  </div>
-
-  <div class="project-card placeholder" aria-hidden="true">
-    <div class="cover">Coming soon</div>
-    <div class="body">
-      <p class="title">&nbsp;</p>
-      <p class="desc">&nbsp;</p>
-    </div>
-  </div>
-
 </div>
 
 # 📝 Publications

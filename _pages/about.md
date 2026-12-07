@@ -129,7 +129,7 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">BIBM 2024</span> [CFAH: A Chinese Dataset for Detecting False Advertising in Healthcare](https://arxiv.org/abs/2409.05005), Weiru Fu, <span style="color: #00369F;">**Junyu Lu**</span>, Youlin Wu, Guangtao Xu, Liang Yang, Hongfei Lin, Jian Wang. [[Repo]](https://github.com/FuWeiru/CFAH)
 
 
-**Note**: The full list of publications is in [Google Scholar](https://scholar.google.com/citations?user=mMaIn0QAAAAJ&hl=zh-CN).
+**Note**: <sup>†</sup> denotes equal contribution. The full list of publications is in [Google Scholar](https://scholar.google.com/citations?user=mMaIn0QAAAAJ&hl=zh-CN).
 
 # 📖 Educations
 - *2023.09 - now*, Ph.D. student, School of Computer Science and Technology, [Dalian University of Technology](https://www.dlut.edu.cn).

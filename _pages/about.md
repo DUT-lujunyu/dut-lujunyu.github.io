@@ -18,10 +18,10 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 
-I am currently a third-year Ph.D. student at the School of Computer Science and Technology, Dalian University of Technology, supervised by [Prof. Hongfei Lin](https://scholar.google.com/citations?hl=zh-CN&user=kV68br0AAAAJ). 
+I am currently a fourth-year Ph.D. student at the School of Computer Science and Technology, Dalian University of Technology, supervised by [Prof. Hongfei Lin](https://scholar.google.com/citations?hl=zh-CN&user=kV68br0AAAAJ). 
 My research interests lie in natural language processing, text mining, and AI security. 
 I am particularly interested in detecting hate speech and hateful memes prevalent on social platforms by developing novel deep learning methods, specifically large language models, for semantic analysis.
-I also have a fortunate opportunity to work with [Prof. Roy Ka-Wei Lee](https://scholar.google.com/citations?user=uQxdOlsAAAAJ) at Singapore University of Technology and Design.
+I also have a fortunate opportunity to work with [Prof. Roy Ka-Wei Lee](https://scholar.google.com/citations?user=uQxdOlsAAAAJ) at the University of British Columbia.
 
 If you are interested in my work, please contact me via [dut_ljy@foxmail.com](dut_ljy@foxmail.com).
 
@@ -108,7 +108,7 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 <!-- - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ACL 2024</span><span style="color:red">(Oral)</span> [GenTranslate: Large Language Models are Generative Multilingual Speech and Machine Translators](https://aclanthology.org/2024.acl-long.5.pdf), **<u>Yuchen Hu</u>**, Chen Chen, Chao-Han Huck Yang, Ruizhe Li, Dong Zhang, Zhehuai Chen, Eng Siong Chng. [[Code]](https://github.com/YUCHEN005/GenTranslate) [[Data]](https://huggingface.co/datasets/PeacefulData/HypoTranslate) -->
 
 ## Main Publications
-- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">SIGIR 2026</span> Decoding Multimodal Cues: Unveiling the Implicit Meaning Behind Hateful Videos, <span style="color: #00369F;">**Junyu Lu**</span>, Deyi Ji, Liqun Liu, Xiaokun Zhang, Youlin Wu, Roy Ka-Wei Lee, Peng Shu, Huan Yu, Jie Jiang, Bo Xu, Liang Yang, Hongfei Lin.
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">SIGIR 2026</span> Decoding Multimodal Cues: Unveiling the Implicit Meaning Behind Hateful Videos, <span style="color: #00369F;">**Junyu Lu**</span>, Deyi Ji, Liqun Liu, Xiaokun Zhang, Youlin Wu, Roy Ka-Wei Lee, Peng Shu, Huan Yu, Jie Jiang, Bo Xu, Liang Yang, Hongfei Lin. [[Repo]](https://github.com/DUT-lujunyu/IARE)
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">SIGIR 2025</span> [Is Having Rationales Enough? Rethinking Knowledge Enhancement for Multimodal Hateful Meme Detection](https://dl.acm.org/doi/abs/10.1145/3726302.3730014), <span style="color: #00369F;">**Junyu Lu**</span>, Bo Xu, Xiaokun Zhang, Haohao Zhu, Kaichun Wang, Liang Yang, Hongfei Lin.
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ACL 2025 findings</span> [Is LLM an Overconfident Judge? Unveiling the Capabilities of LLMs in Detecting Offensive Language with Annotation Disagreement](https://arxiv.org/abs/2502.06207), <span style="color: #00369F;">**Junyu Lu**</span>, Kai Ma, Kaichun Wang, Kelaiti Xiao, Roy Ka-Wei Lee, Bo Xu, Liang Yang, Hongfei Lin. [[Repo]](https://github.com/DUT-lujunyu/Disagreement)
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">NeurIPS 2024</span> [Towards Comprehensive Detection of Chinese Harmful Memes](https://arxiv.org/abs/2410.02378), <span style="color: #00369F;">**Junyu Lu**</span>, Bo Xu, Xiaokun Zhang, Hongbo Wang, Haohao Zhu, Dongyu Zhang, Liang Yang, Hongfei Lin. [[Repo]](https://github.com/DUT-lujunyu/ToxiCN_MM)

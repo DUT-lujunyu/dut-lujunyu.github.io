@@ -27,6 +27,9 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 Our two papers were accepted by AAAI 2027!
+- *2026.08*: &nbsp;🎉🎉 I am honored to receive the Outstanding Student Award from the Tencent Rhino-Bird Elite Talent Program (only 10 recipients nationwide)!
+- *2026.04*: &nbsp;🎉🎉 Our one paper was accepted by ACL 2026 (Industry Track)!
 - *2026.04*: &nbsp;🎉🎉 Our one paper was accepted by SIGIR 2026!
 
 # 🚀 Projects
@@ -97,6 +100,15 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
     <div class="body">
       <p class="title">ToxiCN-Family</p>
       <p class="desc">Chinese toxic language benchmarks — text &amp; multimodal (ToxiCN, ToxiCN_MM).</p>
+    </div>
+  </a>
+
+  <!-- CITA -->
+  <a class="project-card" href="https://huggingface.co/datasets/kk04jy/CITA" target="_blank">
+    <img class="cover" src="images/projects/cita.png" alt="CITA">
+    <div class="body">
+      <p class="title">CITA</p>
+      <p class="desc">Red-teaming, benchmarking, and defense for implicit Chinese toxic language detection.</p>
     </div>
   </a>
 

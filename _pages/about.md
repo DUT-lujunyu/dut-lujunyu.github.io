@@ -105,7 +105,7 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 
   <!-- CITA -->
   <a class="project-card" href="https://huggingface.co/datasets/kk04jy/CITA" target="_blank">
-    <img class="cover" src="images/projects/CITA.png" alt="CITA">
+    <img class="cover" src="images/projects/cita.png" alt="CITA">
     <div class="body">
       <p class="title">CITA</p>
       <p class="desc">Red-teaming, benchmarking, and defense for implicit Chinese toxic language detection.</p>

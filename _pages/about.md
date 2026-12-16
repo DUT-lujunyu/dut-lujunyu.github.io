@@ -30,10 +30,13 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 
 <div style="max-height: 150px; overflow-y: auto; padding-right: 12px;" markdown="1">
 
-- *2026.11*: &nbsp;🎉🎉 Our two papers were accepted by AAAI 2027!
-- *2026.08*: &nbsp;🎉🎉 I am honored to receive the Outstanding Student Award from the Tencent Rhino-Bird Elite Talent Program (only 10 recipients nationwide)!
-- *2026.04*: &nbsp;🎉🎉 One of our papers was accepted by ACL 2026 (Industry Track)!
-- *2026.04*: &nbsp;🎉🎉 One of our papers was accepted by SIGIR 2026!
+- *2026.12*: &nbsp;🎉 Our survey on Chinese toxic content detection and safeguarding was accepted by TAFFC!
+- *2026.11*: &nbsp;🎉 Our two papers were accepted by AAAI 2027!
+- *2026.10*: &nbsp;🎉 I am honored to receive the Qu Bochuan Scholarship, the highest student honor at Dalian University of Technology!
+- *2026.09*: &nbsp;🎉 I am honored to receive the National Scholarship for Graduate Students!
+- *2026.08*: &nbsp;🎉 I am honored to receive the Outstanding Student Award from the Tencent Rhino-Bird Elite Talent Program (only 10 recipients nationwide)!
+- *2026.04*: &nbsp;🎉 One of our papers was accepted by ACL 2026 (Industry Track)!
+- *2026.04*: &nbsp;🎉 One of our papers was accepted by SIGIR 2026!
 
 </div>
 

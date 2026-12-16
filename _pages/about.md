@@ -27,10 +27,15 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 
 
 # 🔥 News
+
+<div style="max-height: 150px; overflow-y: auto; padding-right: 12px;" markdown="1">
+
 - *2026.11*: &nbsp;🎉🎉 Our two papers were accepted by AAAI 2027!
 - *2026.08*: &nbsp;🎉🎉 I am honored to receive the Outstanding Student Award from the Tencent Rhino-Bird Elite Talent Program (only 10 recipients nationwide)!
-- *2026.04*: &nbsp;🎉🎉 Our one paper was accepted by ACL 2026 (Industry Track)!
-- *2026.04*: &nbsp;🎉🎉 Our one paper was accepted by SIGIR 2026!
+- *2026.04*: &nbsp;🎉🎉 One of our papers was accepted by ACL 2026 (Industry Track)!
+- *2026.04*: &nbsp;🎉🎉 One of our papers was accepted by SIGIR 2026!
+
+</div>
 
 # 🚀 Projects
 
@@ -154,10 +159,6 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 - *2022.07 - 2022.12*, [China Mobile Research Institution](http://cmri.chinamobile.com/), Beijing, China. Supervisor: Dr. [Xue Han](https://scholar.google.com/citations?hl=zh-CN&user=Rg4xqCgAAAAJ)
 
 
-# 💬 Invited Talks
-- *2024.11*, NeurIPS2024 Pre-Presentation Meeting. AI Time. [[news](https://mp.weixin.qq.com/s/pI64JxiMY_B1gQYp9h2jPw)][[video](https://www.bilibili.com/video/BV19hUUYdE2k)]
-- *2024.11*, **Academic Forum for Doctoral Students in 2024**. School of Computer Science and Technology, Dalian University of Technology. [[news](https://mp.weixin.qq.com/s/b_Pa7PUG_dxToUaF3EbgAQ)]
-
 # 🧑‍🔬 Services
 ## Organizer  
 - [CCL25-Eval Task 10: Fine-grained Chinese Hate Speech Detection Evaluation.](https://tianchi.aliyun.com/competition/entrance/532298)
@@ -165,6 +166,11 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 ## Reviewer
 - Conference PC Member: NeurIPS, WWW, SIGIR, ACL ARR, COLING, BIBM, ICASSP, 
 - Journal Reviewer: TASLP, TKDD, TALLIP, ESWA, KBS
+
+
+# 💬 Invited Talks
+- *2024.11*, NeurIPS2024 Pre-Presentation Meeting. AI Time. [[news](https://mp.weixin.qq.com/s/pI64JxiMY_B1gQYp9h2jPw)][[video](https://www.bilibili.com/video/BV19hUUYdE2k)]
+- *2024.11*, **Academic Forum for Doctoral Students in 2024**. School of Computer Science and Technology, Dalian University of Technology. [[news](https://mp.weixin.qq.com/s/b_Pa7PUG_dxToUaF3EbgAQ)]
 
 
 # 🎖 Honors and Awards

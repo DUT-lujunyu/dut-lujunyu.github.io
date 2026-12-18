@@ -142,19 +142,27 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 <style>
 .selected-scholar-citation {
   display: inline-block;
-  margin-left: 4px;
-  padding: 0 6px;
-  border: 1px solid #00369F;
+  margin-left: 5px;
+  padding: 1px 8px;
+  background-color: #B45309;
+  color: #ffffff !important;
+  border: none;
   border-radius: 3px;
-  color: #00369F;
-  font-size: 12px;
+  font-size: 13px;
+  font-weight: 600;
   line-height: 1.5;
-  text-decoration: none;
+  text-decoration: none !important;
   white-space: nowrap;
   vertical-align: baseline;
 }
-.selected-scholar-citation:hover { text-decoration: underline; }
-.selected-scholar-citation[hidden] { display: none !important; }
+
+.selected-scholar-citation:hover {
+  background-color: #92400E;
+}
+
+.selected-scholar-citation[hidden] {
+  display: none !important;
+}
 </style>
 
 <script defer src="{{ '/assets/js/selected-scholar-citations.js' | relative_url }}" data-repository="{{ site.repository | default: 'DUT-lujunyu/dut-lujunyu.github.io' }}"></script>

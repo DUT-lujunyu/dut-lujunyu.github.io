@@ -144,8 +144,8 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
   display: inline-block;
   margin-left: 5px;
   padding: 1px 8px;
-  background-color: #B45309;
-  color: #ffffff !important;
+  background-color: #FEF3C7;
+  color: #92400E !important;
   border: none;
   border-radius: 3px;
   font-size: 13px;
@@ -157,7 +157,7 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 }
 
 .selected-scholar-citation:hover {
-  background-color: #92400E;
+  background-color: #FDE68A;
 }
 
 .selected-scholar-citation[hidden] {

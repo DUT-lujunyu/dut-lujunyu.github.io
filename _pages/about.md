@@ -26,7 +26,7 @@ I also have a fortunate opportunity to work with [Prof. Roy Ka-Wei Lee](https://
 If you are interested in my work, please contact me via [dut_ljy@foxmail.com](dut_ljy@foxmail.com).
 
 
-# 🔥 News
+<!-- # 🔥 News
 
 <div style="max-height: 150px; overflow-y: auto; padding-right: 12px;" markdown="1">
 
@@ -38,7 +38,7 @@ If you are interested in my work, please contact me via [dut_ljy@foxmail.com](du
 - *2026.04*: &nbsp;🎉 One of our papers was accepted by ACL 2026 (Industry Track)!
 - *2026.04*: &nbsp;🎉 One of our papers was accepted by SIGIR 2026!
 
-</div>
+</div> -->
 
 # 🚀 Projects
 
